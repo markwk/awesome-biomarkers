@@ -145,7 +145,11 @@ The tracker currently provides several panels:
 - Lipids
 - Advanced - an example sheet for custom logging of additional biomarkers
 
-Ranges can be adjusted according to your lab, doctor or own targets. Based on targets, conditional formatted will highlight results outside of the range. 
+Ranges can be adjusted according to your lab, doctor or own targets. Based on targets, conditional formatted will highlight results outside of the range.
+
+**Digital Tracking Tools:**
+
+- [Bloodboy](https://github.com/ashugaev/bloodboy-biomarkers-tracker) - AI-powered tool to extract lab results from PDFs, convert units and visualize trends over time.
 
 ### How to Use the Blood Tests Tracker
 
