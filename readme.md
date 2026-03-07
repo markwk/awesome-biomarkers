@@ -140,6 +140,7 @@ Feel free to use, comment, share, contribute. This is very much a collaborative 
 The tracker currently provides several panels:
 
 - Biomarker Tracker - Highlights key health and wellness biomarkers and a target goal
+- [Bloodboy](https://github.com/mizoloff/bloodboy) - Privacy-first browser-based blood test tracker. Helps track biomarkers with local storage. No account required.
 - CBC
 - Chemistry
 - Lipids
