@@ -122,6 +122,7 @@ Feel free to use, comment, share, contribute. This is very much a collaborative 
 - Inside Tracker
 - WellnessFX
 - Life Extension
+- [DeepDNA](https://deepdna.ai) — European AI-powered DNA analysis platform. Upload raw genetic data for health, nutrigenomics, and pharmacogenomics insights. GDPR-compliant, EU servers.
 
 ## Books
 
