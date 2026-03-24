@@ -140,6 +140,7 @@ Feel free to use, comment, share, contribute. This is very much a collaborative 
 The tracker currently provides several panels:
 
 - Biomarker Tracker - Highlights key health and wellness biomarkers and a target goal
+- [Bloodboy](https://github.com/mizoloff/bloodboy) - Privacy-first browser-based blood test tracker. Helps track biomarkers with local storage. No account required.
 - CBC
 - Chemistry
 - Lipids
@@ -154,6 +155,10 @@ Ranges can be adjusted according to your lab, doctor or own targets. Based on ta
 - Second, under the menu tab for "File," scroll down and select "Make a Copy." This will duplicate the sheet. 
 - After that, go to your new tracking template and start adding your blood test results. 
 - You may need to adjust the units, reference ranges and targets according to your lab, country and/or health situation.
+
+### Other Tracking Tools
+
+- [Bloodboy](https://github.com/mizoloff/bloodboy) - Privacy-first browser-based blood test tracker with local storage and visualization. No account required.
 
 For problems, ideas, feedback and changes, please post a comment in the [issue queue](https://github.com/markwk/awesome-biomarkers/issues). Be sure to include a link to your version of the tracking template. 
 
